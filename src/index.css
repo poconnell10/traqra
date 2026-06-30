@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Revploy design tokens — FPG palette (§3).
+ *
+ * GUARDRAIL #6: Semantic color usage is mandatory. Every token below has a
+ * defined meaning. Colors are never used decoratively outside their semantic
+ * role. The TypeScript mirror of these values lives in src/shared/lib/tokens.ts.
+ */
+:root {
+  /* --- Brand colors (§3.1) --- */
+  --color-navy: #0d1f3c; /* Primary structural — nav, sidebars, headers */
+  --color-navy-light: #1a3254; /* Hover states on navy surfaces */
+  --color-gold: #f5a623; /* Signature accent — active states, highlights, badges */
+  --color-gold-light: #fdf0d5; /* Gold tint for backgrounds */
+  --color-white: #ffffff; /* Cards, modals, content backgrounds */
+  --color-gray-50: #f4f6f9; /* Page backgrounds */
+  --color-gray-100: #e8ecf2; /* Dividers, borders */
+  --color-gray-400: #9aa3b2; /* Placeholder text, muted labels */
+  --color-gray-700: #374151; /* Body text */
+  --color-gray-900: #111827; /* Headings */
+
+  /* --- Semantic colors (§3.2) --- */
+  --color-success: #16a34a; /* Complete / healthy */
+  --color-warning: #d97706; /* At risk / attention */
+  --color-danger: #dc2626; /* Critical / failure */
+  --color-info: #2563eb; /* Informational */
+  --color-muted: #9aa3b2; /* Inactive / not started */
+
+  /* --- Typography (§3.3) --- */
+  --font-sans: 'DM Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+}
+
+* {
+  border-color: var(--color-gray-100);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  color: var(--color-gray-700);
+  background-color: var(--color-gray-50);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-gray-900);
+}
+
+/* Data codes / IDs — IBM Plex Mono, gray-400, uppercase (§3.4) */
+.data-code {
+  font-family: var(--font-mono);
+  color: var(--color-gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}

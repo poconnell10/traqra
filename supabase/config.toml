@@ -1,0 +1,11 @@
+# Supabase project config (local CLI). project_id is a local label only.
+project_id = "revploy"
+
+[db]
+major_version = 15
+
+[functions.events-dispatcher]
+verify_jwt = false
+
+[functions.ttv-daily-scorer]
+verify_jwt = false
